@@ -10,4 +10,4 @@ Before installing this program, the device being used must meet these minimum re
 * This file can be saved to any location within the user's system
 
 #Running the App
-* After the app is successfully installed, it can be navigated through following the user guide
+* After the app is successfully installed, it can be navigated through following the [user guide](https://github.com/devguarv/Yr-12-HSC-SDD-Task-2/wiki/User-Guide)
